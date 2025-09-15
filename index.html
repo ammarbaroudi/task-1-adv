@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body dir="ltr">
+    <h1>Library Management System</h1>
+
+    <div>
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Search by title or author"
+      />
+      <select id="categorySelect">
+        <option value="All">All</option>
+      </select>
+      <button id="clearBtn">Clear</button>
+    </div>
+    <h3>Add New Book</h3>
+    <form id="addBookForm">
+      <input id="title" placeholder="Title" required />
+      <input id="author" placeholder="Author" required />
+      <input id="category" placeholder="Category" required />
+      <label> <input type="checkbox" id="isReference" /> Reference Book </label>
+      <input
+        id="locationCode"
+        placeholder="Location Code"
+        style="display: none"
+      />
+      <label>
+        <input type="checkbox" id="isAvailable" checked /> Available
+      </label>
+      <button type="submit">Add</button>
+    </form>
+    <div id="booksContainer"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
